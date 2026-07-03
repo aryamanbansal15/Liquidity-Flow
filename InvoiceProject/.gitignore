@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.egg-info/
+
+# Database (don't commit the actual db file, only schema)
+*.db
+*.sqlite
+*.sqlite3
+
+# React / Node
+invoice-ui/node_modules/
+invoice-ui/dist/
+invoice-ui/.env
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
